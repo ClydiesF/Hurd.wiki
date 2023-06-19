@@ -1,0 +1,1 @@
+I want this to be the page where we add our testing strategy to how we do things from now on. and this needs to be how we Rolle from now. there needs to be multiple ways of testing this application. 
